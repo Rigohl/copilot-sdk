@@ -42,7 +42,7 @@ run-name: "Issue Triage Agent"
 
 jobs:
   activation:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     permissions:
       contents: read
     outputs:
